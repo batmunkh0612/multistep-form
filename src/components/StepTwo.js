@@ -1,12 +1,12 @@
 import Input from "./Input";
 
-const StepTwo = () => {
+const StepTwo = ({ handleInputValue }) => {
   return (
     <>
-      <Input title="Email" type="email" />
-      <Input title="Phone number" />
-      <Input title="Password" type="password" />
-      <Input title="Confirm password"  type="password"/>
+      <Input title="Email" type="email" handleInputValue={handleInputValue} />
+      <Input title="Phone number" handleInputValue={handleInputValue} />
+      <Input title="Password" type="password" handleInputValue={handleInputValue} />
+      <Input title="Confirm password"  type="password" handleInputValue={handleInputValue}/>
     </>
   );
 };
